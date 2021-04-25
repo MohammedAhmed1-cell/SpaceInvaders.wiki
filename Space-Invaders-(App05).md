@@ -10,7 +10,17 @@ Hi, I have made a cult classic of game called space invaders, in where you have 
 2. A message box will appear and say how many enemies you have destroyed after you have taken 100 damage.
 
 # Screenshots
-Behind the scenes: 
+# Behind the scenes
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/BTS.png)
+
+# Start
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Start.png)
+
+# Middle
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Middle.png)
+
+# End
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/End.png)
 
 
 # Blackbox testing
