@@ -32,4 +32,9 @@ Hi, I have made a cult classic of game called space invaders, in where you have 
 | 4 | Enemies | Kill > 5 enemies | Enemies spawn faster | After you kill 5 or more enemy ships, the enemies move faster making it more difficult |
 | 5 | Game over | When the damage gets to 100 | Game is over | when you get to 100 damage a message box appears how many ships you have destroyed and saying press OK to restart | 
 | 6 | Enemies | | | | When you get hit by an enemy, the damage is 5 and when the enemies get past you the damage is 10 |
+
 # Evaluation
+
+1. I could tweak the difficulty.
+2. I have used less code.
+3. A limitation is that I could code the directions for the up and right key (Possibility).
