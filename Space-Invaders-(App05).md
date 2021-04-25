@@ -10,6 +10,8 @@ Hi, I have made a cult classic of game called space invaders, in where you have 
 2. A message box will appear and say how many enemies you have destroyed after you have taken 100 damage.
 
 # Screenshots
+Behind the scenes: 
+
 
 # Blackbox testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
