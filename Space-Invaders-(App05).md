@@ -1,10 +1,23 @@
 Welcome to the SpaceInvaders wiki!
 
-#Introduction
+# Introduction
 
 Hi, I have made a cult classic of game called space invaders, in where you have defeat the enemy ships and get the highest score. However if you get to 100 damage, then the game will be over. 
 
-#Extra features
+# Extra features
 
 1. Kill 5 or more enemies every time, they will increase in speed.
 2. A message box will appear and say how many enemies you have destroyed after you have taken 100 damage.
+
+# Screenshots
+
+# Blackbox testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 1 | Directions | Left arrow key | Move to the left | Player moves left |
+| 2 | Directions | Right arrow key | Move to the right | Player moves right |
+| 3 | Shooting | Space key | Ship shoots bullet | Player shoots bullets |
+| 4 | Enemies | Kill > 5 enemies | Enemies spawn faster | After you kill 5 or more enemy ships, the enemies move faster making it more difficult |
+| 5 | Game over | When the damage gets to 100 | Game is over | when you get to 100 damage a message box appears how many ships you have destroyed and saying press OK to restart | 
+| 6 | Enemies | | | | When you get hit by an enemy, the damage is 5 and when the enemies get past you the damage is 10 |
+# Evaluation
