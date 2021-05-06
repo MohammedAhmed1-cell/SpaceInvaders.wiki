@@ -12,14 +12,14 @@ Hi, I have made a cult classic of game called space invaders, in where you have 
 # Use Case Diagram
 ![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Use%20case%20diagram.png)
 
-| Specification | 
+| Case | Specification | 
 |:---:|-----|
-Player: With the ship you move left and right with the left and right arrow keys and the space key to shoot.
-Shoot enemy: When you shoot an enemy ship it disappears and another enemy ship spawns.
-Shoot 5 or more enemies: When you shoot 5 enemy ships every time, the speed of the enemies spawn faster.
-Enemy hits player: When the enemy hits the player you gain 5 damage.
-enemy goes past player: When an enemy goes past the player you gain 10 damage.
-100 damage = death: When you hit 100 damage you lose and it will show a message showing that you have died and shows how many enemy ships you have killed.
+| Player | With the ship you move left and right with the left and right arrow keys and the space key to shoot. |
+| Shoot enemy | When you shoot an enemy ship it disappears and another enemy ship spawns. |
+| Shoot 5 or more enemies | When you shoot 5 enemy ships every time, the speed of the enemies spawn faster. |
+| Enemy hits player | When the enemy hits the player you gain 5 damage. |
+| Enemy goes past player | When an enemy goes past the player you gain 10 damage. |
+| 100 damage = death | When you hit 100 damage you lose and it will show a message showing that you have died and shows how many enemy ships you have killed. |
 
 # Class Diagram
 ![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Class%20Diagram%201.png)
