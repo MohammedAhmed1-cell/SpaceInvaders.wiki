@@ -9,6 +9,14 @@ Hi, I have made a cult classic of game called space invaders, in where you have 
 1. Kill 5 or more enemies every time, they will increase in speed.
 2. A message box will appear and say how many enemies you have destroyed after you have taken 100 damage.
 
+# Use Case Diagram
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Use%20case%20diagram.png)
+
+# Class Diagram
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Class%20Diagram%201.png)
+![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/Class%20Diagram%202.png)
+
+
 # Screenshots
 # Behind the scenes
 ![](https://github.com/MohammedAhmed1-cell/SpaceInvaders/blob/master/SpaceInvaders/images/BTS.png)
